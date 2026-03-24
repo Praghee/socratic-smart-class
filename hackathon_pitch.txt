@@ -1,0 +1,35 @@
+Pitch: Socratic Smart Class
+Tagline: The Multi-Agent AI that Cures Passive Learning.
+
+🚨 The Problem
+Watching videos or reading articles is passive. When students get stuck, they tune out. Traditional education is one-to-many, leaving no room for personalized, interactive guidance.
+
+✨ The Solution
+Socratic Smart Class is an instant, personalized, audio-visual classroom on any topic. But here is the magic: it doesn’t just lecture you. It pauses, asks you questions, listens to your answers, and guides you to the truth using the Socratic method.
+
+⚙️ How It Works: The 4-Agent Architecture
+I broke the cognitive load into a team of 4 specialized AI agents:
+
+The Researcher: You type a topic. It instantly mines the facts and builds a custom knowledge base (RAG).
+
+The Visual Director: Turns that knowledge into a 5-scene narrated video, generating the script, the images, and the voiceover.
+
+The Socratic Tutor: The heart of the app. It interrupts the video to test your understanding. It uses a human-like voice to chat with you, nudging you toward the right answer instead of just spoon-feeding it.
+
+The Assessor: Creates a custom quiz based exactly on what you just learned and generates a downloadable PDF study guide with a mind map.
+
+🛠️ The Google Tech Stack
+I built this entirely on Google’s cutting-edge cloud and AI ecosystem:
+
+The Brains: Gemini 2.5 Flash powers the blazing-fast reasoning and dialogue for all agents.
+
+The Conductor: Google ADK (Agent Development Kit) orchestrates the workflow, passing memory and context seamlessly between the 4 agents.
+
+The Media: Gemini Image Models generate the scene visuals, and Google Cloud TTS (Text-to-Speech) provides the emotional, human-sounding narration.
+
+The Backend: Firebase handles user authentication and real-time state management (syncing the video player and chat), while Google Cloud Storage securely hosts the generated audio files, images, and downloadable PDF notes and finally application is deployed using Google Cloud Run.
+
+🚀 Why It Wins
+I ain't just summarizing text. By combining Agentic AI, real-time voice, and the Socratic method, I'm transforming passive scrolling into active, deep comprehension. This is the future of 1-on-1 personalized education at scale.
+
+Youtube Video Link: https://www.youtube.com/watch?v=w0hBL5Kd0lI

@@ -1,0 +1,11 @@
+﻿src/app/api/agent1-research/route.ts(10,7): error TS2561: Object literal may only specify known properties, but 'instructions' does not exist in type 'LlmAgentConfig'. Did you mean to write 'instruction'?
+src/app/api/agent1-research/route.ts(20,34): error TS2339: Property 'run' does not exist on type 'LlmAgent'.
+src/app/api/agent2-visuals/route.ts(15,7): error TS2561: Object literal may only specify known properties, but 'instructions' does not exist in type 'LlmAgentConfig'. Did you mean to write 'instruction'?
+src/app/api/agent2-visuals/route.ts(30,37): error TS2339: Property 'run' does not exist on type 'LlmAgent'.
+src/app/api/agent3-tutor/route.ts(13,7): error TS2561: Object literal may only specify known properties, but 'instructions' does not exist in type 'LlmAgentConfig'. Did you mean to write 'instruction'?
+src/app/api/agent3-tutor/route.ts(33,37): error TS2339: Property 'run' does not exist on type 'LlmAgent'.
+src/app/api/agent4-assessment/route.ts(10,7): error TS2561: Object literal may only specify known properties, but 'instructions' does not exist in type 'LlmAgentConfig'. Did you mean to write 'instruction'?
+src/app/api/agent4-assessment/route.ts(40,37): error TS2339: Property 'run' does not exist on type 'LlmAgent'.
+src/components/views/LearningView.tsx(58,23): error TS2339: Property 'checkpoint_questions' does not exist on type 'LessonAssets'.
+src/components/views/LearningView.tsx(58,60): error TS2339: Property 'checkpoint_questions' does not exist on type 'LessonAssets'.
+src/components/views/LearningView.tsx(59,37): error TS2339: Property 'checkpoint_questions' does not exist on type 'LessonAssets'.

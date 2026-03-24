@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@plugin "tailwind-scrollbar";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-outfit: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-outfit), var(--font-sans), system-ui, sans-serif;
+}
+
+/* Global scrollbar fallback for non-Tailwind elements */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1e293b transparent;
+}
